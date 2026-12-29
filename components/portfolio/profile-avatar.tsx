@@ -18,7 +18,7 @@ function initialsOf(name: string) {
     .join("")
 }
 
-export function ProfileAvatar({ name, src = "/profile.webp" }: ProfileAvatarProps) {
+export function ProfileAvatar({ name, src = "/profile.jpg" }: ProfileAvatarProps) {
   const [failed, setFailed] = useState(false)
 
   return (
